@@ -1,14 +1,27 @@
 # Android Development Labs (Kotlin)
 
-Практические лабораторные работы и архитектурные паттерны Android-разработки на языке **Kotlin**, собранные по двум книгам:
+Практические лабораторные работы по нативной Android-разработке на **Kotlin** на базе книг:
 1. *«Android. Программирование для профессионалов»* (Big Nerd Ranch Guide, 4-е изд.)
 2. *«Нативная разработка мобильных приложений. Перекрестный справочник»* (O'Reilly)
 
-## Структура лабораторных работ
-- **`lab_01_geoquiz/`** — Activity, MVC, жизненный цикл, `ViewModel`, `onSaveInstanceState` (BNR гл. 1–6; O'Reilly гл. 1–2).
-- **`lab_02_criminal_list/`** — UI-фрагменты, `FragmentManager`, `RecyclerView`, `ConstraintLayout` (BNR гл. 8–10, 12).
-- **`lab_03_persistence/`** — Базы данных `Room` (Entity, DAO, TypeConverters, Migration), файлы `InputStream/OutputStream` и `SharedPreferences` (BNR гл. 11, 26; O'Reilly гл. 6–7, 11).
-- **`lab_04_concurrency/`** — Многопоточность (`Executor`, `HandlerThread`, `WorkManager`), `LiveData` (BNR гл. 11, 25, 27; O'Reilly гл. 8).
-- **`lab_05_intents_media/`** — Неявные интенты, `FileProvider`, масштабирование `Bitmap` (`inSampleSize`) и локализация (BNR гл. 15–18).
-- **`lab_06_networking_events/`** — Сетевые запросы (`Retrofit`), парсинг JSON и передача событий (BNR гл. 24, 28; O'Reilly гл. 5, 9, 12).
-- **`lab_07_testing_custom_view/`** — Модульные тесты (`JUnit`) и пользовательские `View` с обработкой касаний (BNR гл. 20, 30; O'Reilly гл. 3–4, 14).
+## Требования к окружению
+- **Android Studio** (Ladybug / Hedgehog или новее) и **JDK 17+**
+- **Android SDK:** `minSdk = 21` (Android 5.0), `targetSdk = 34+`
+- **Стек:** Kotlin, AndroidX / Jetpack (`ViewModel`, `LiveData`, `Room`, `WorkManager`), `Retrofit`, `Gson`, `JUnit 4`
+
+## Инструкция по запуску и проверке
+1. **Клонирование репозитория:**
+   `git clone https://github.com`
+2. **Интеграция в проект Android Studio:**
+   Создайте проект с шаблоном *Empty Views Activity* (Kotlin, API 21+) и скопируйте нужные модули из папок `lab_01_*` — `lab_07_*` в директорию `app/src/main/` (а тесты — в `app/src/test/`).
+3. **Запуск модульных тестов из терминала:**
+   `./gradlew testDebugUnitTest`
+
+## Содержание лабораторных работ
+- **`lab_01_geoquiz/`** — `Activity`, MVC, жизненный цикл, `ViewModel` и `onSaveInstanceState`.
+- **`lab_02_criminal_list/`** — UI-фрагменты, `FragmentManager`, `RecyclerView` (`DiffUtil`) и `ConstraintLayout`.
+- **`lab_03_persistence/`** — База данных `Room` (`Entity`, `DAO`, `TypeConverters`, `Migration 1->2`) и потоки `InputStream`/`OutputStream`.
+- **`lab_04_concurrency/`** — Фоновые потоки (`Executor`, `WorkManager`) и реактивный `LiveData` (`switchMap`).
+- **`lab_05_intents_media/`** — Неявные интенты, `FileProvider`, масштабирование `Bitmap` (`inSampleSize`) и локализация (`values-es`).
+- **`lab_06_networking_events/`** — Сетевой клиент `Retrofit` + `Gson`, локальная шина событий и `BroadcastReceiver`.
+- **`lab_07_testing_custom_view/`** — Кастомный `View` с обработкой касаний (`onTouchEvent`, `onDraw`) и тесты `JUnit 4`.
