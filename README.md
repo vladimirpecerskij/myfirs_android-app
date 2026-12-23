@@ -1,5 +1,7 @@
 # Android Development Labs (Kotlin)
 
+[![Kotlin Unit Tests CI](https://github.commyfirs_android-app/actions/workflows/kotlin-ci.yml/badge.svg)](https://github.commyfirs_android-app/actions/workflows/kotlin-ci.yml)
+
 Практические лабораторные работы по нативной Android-разработке на **Kotlin** на базе книг:
 1. *«Android. Программирование для профессионалов»* (Big Nerd Ranch Guide, 4-е изд.)
 2. *«Нативная разработка мобильных приложений. Перекрестный справочник»* (O'Reilly)
