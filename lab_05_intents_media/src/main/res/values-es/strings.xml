@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">IntentoCriminal</string>
+    <string name="crime_photo_description">Miniatura de la foto de la escena del crimen</string>
+    <string name="crime_camera_description">Tomar foto de la escena del crimen</string>
+    <string name="crime_report_subject">IntentoCriminal Informe del Crimen</string>
+    <string name="send_report">Enviar el informe del crimen a través de</string>
+</resources>

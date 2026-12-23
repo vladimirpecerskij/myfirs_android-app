@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="crime_photo_description">Crime scene photo thumbnail</string>
+    <string name="crime_camera_description">Take crime scene photo</string>
+    <string name="crime_report_subject">CriminalIntent Crime Report</string>
+    <string name="send_report">Send crime report via</string>
+</resources>
